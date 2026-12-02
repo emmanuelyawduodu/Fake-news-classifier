@@ -1,0 +1,233 @@
+{
+  "best_model": "Logistic Regression",
+  "test": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "confusion_matrix": [
+    [
+      420,
+      0
+    ],
+    [
+      0,
+      438
+    ]
+  ],
+  "comparison": [
+    {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "model": "Logistic Regression",
+      "train_seconds": 0.6
+    },
+    {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "model": "Linear SVM",
+      "train_seconds": 0.7
+    },
+    {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "model": "Passive Aggressive",
+      "train_seconds": 0.6
+    }
+  ],
+  "cross_validation": {
+    "folds": 5,
+    "f1_mean": 1.0,
+    "f1_std": 0.0
+  },
+  "leakage_experiment": {
+    "naive_accuracy": 1.0,
+    "naive_f1": 1.0,
+    "cleaned_accuracy": 1.0,
+    "cleaned_f1": 1.0
+  },
+  "top_features": {
+    "real": [
+      [
+        "said",
+        -3.5640907287597656
+      ],
+      [
+        "quarter according",
+        -2.560948610305786
+      ],
+      [
+        "quarter",
+        -2.560948610305786
+      ],
+      [
+        "preliminary revised",
+        -2.560948610305786
+      ],
+      [
+        "preliminary",
+        -2.560948610305786
+      ],
+      [
+        "revised",
+        -2.560948610305786
+      ],
+      [
+        "said figures",
+        -2.560948610305786
+      ],
+      [
+        "statement officials",
+        -2.560948610305786
+      ],
+      [
+        "figures preliminary",
+        -2.560948610305786
+      ],
+      [
+        "says",
+        -2.405881643295288
+      ],
+      [
+        "officials said",
+        -1.9093971252441406
+      ],
+      [
+        "officials",
+        -1.9093971252441406
+      ],
+      [
+        "statement",
+        -1.9093971252441406
+      ],
+      [
+        "according",
+        -1.9093971252441406
+      ],
+      [
+        "according statement",
+        -1.9093971252441406
+      ],
+      [
+        "month",
+        -1.637176275253296
+      ],
+      [
+        "update",
+        -1.637176275253296
+      ],
+      [
+        "update month",
+        -1.637176275253296
+      ],
+      [
+        "friday",
+        -1.5453133583068848
+      ],
+      [
+        "declined",
+        -1.5289851427078247
+      ]
+    ],
+    "fake": [
+      [
+        "truth",
+        2.522855520248413
+      ],
+      [
+        "say truth",
+        2.1595046520233154
+      ],
+      [
+        "censored",
+        2.1595046520233154
+      ],
+      [
+        "close",
+        2.1595046520233154
+      ],
+      [
+        "sources",
+        2.1595046520233154
+      ],
+      [
+        "sources close",
+        2.1595046520233154
+      ],
+      [
+        "say",
+        2.1595046520233154
+      ],
+      [
+        "real",
+        2.010288715362549
+      ],
+      [
+        "hiding",
+        2.010288715362549
+      ],
+      [
+        "hiding real",
+        2.010288715362549
+      ],
+      [
+        "media",
+        2.000899314880371
+      ],
+      [
+        "fake",
+        1.751114845275879
+      ],
+      [
+        "numbers fake",
+        1.751114845275879
+      ],
+      [
+        "numbers",
+        1.751114845275879
+      ],
+      [
+        "wake",
+        1.7218093872070312
+      ],
+      [
+        "media lying",
+        1.6858327388763428
+      ],
+      [
+        "lying",
+        1.6858327388763428
+      ],
+      [
+        "exposed",
+        1.4897096157073975
+      ],
+      [
+        "breaking",
+        1.4873113632202148
+      ],
+      [
+        "deal",
+        1.239066481590271
+      ]
+    ]
+  },
+  "n_total": 4286,
+  "n_train": 3428,
+  "n_test": 858,
+  "class_balance": {
+    "real": 2097,
+    "fake": 2189
+  },
+  "sklearn_version": "1.9.1",
+  "python_version": "3.12.5",
+  "trained_at": "2026-12-02 21:43 UTC",
+  "seed": 42
+}
